@@ -135,5 +135,4 @@ try:
             st.success("🎉 All critical gaps have been remediated! Every control is rated 2 or higher.")
 
 except Exception as e:
-    st.warning("👋 Welcome! Please upload your completed `nist_assessment.xlsx` file using the sidebar on the left (or ensure it is in the app folder).")
-    st.info("Expected Excel sheet name: `Assessment` | Expected columns: `Function`, `Subcategory ID`, `Subcategory Description`, `Rating`, `Evidence & Notes`")
+    st.error(str(e))
